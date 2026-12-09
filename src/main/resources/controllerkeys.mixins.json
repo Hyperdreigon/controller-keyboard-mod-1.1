@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.controllerkeys.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "ScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

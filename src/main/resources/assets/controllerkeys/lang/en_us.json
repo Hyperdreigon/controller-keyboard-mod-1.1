@@ -1,0 +1,8 @@
+{
+  "category.controllerkeys": "Controller Keyboard",
+  "key.controllerkeys.toggle": "Enable / Disable On-Screen Keyboard",
+  "key.controllerkeys.force": "Show / Hide Keyboard On This Screen",
+  "controllerkeys.toast.title": "On-Screen Keyboard",
+  "controllerkeys.toast.on": "Enabled",
+  "controllerkeys.toast.off": "Disabled (regular keyboard mode)"
+}
